@@ -15,7 +15,7 @@ The library supports the following Java environments:
 
 - Java 7 (or higher)
 - Android 4.0 (Ice Cream Sandwich) (or higher)
-- GoogleAppEngine Google App Engine
+- Google App Engine
 
 The following related projects are built on the Google HTTP Client Library for Java:
 
