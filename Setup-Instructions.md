@@ -11,7 +11,7 @@ To ensure all dependency versions work together and to avoid having to manually 
       <dependency>
         <groupId>com.google.cloud</groupId>
         <artifactId>libraries-bom</artifactId>
-        <version>2.2.0</version>
+        <version>2.2.1</version>
         <type>pom</type>
         <scope>import</scope>
        </dependency>
